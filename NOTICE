@@ -1,0 +1,4 @@
+KerfPact · Open Agentic Web Challenge
+Original project code is licensed under Apache-2.0.
+public/runtime and public/bridge/action-bridge.html are distributed from Cognizant AI Labs agentic-web, revision c664b0f2a7b8bb9a7d2a82468dfe474c4725001a (Apache-2.0). See public/runtime/LICENSE.txt and README.md.
+The browser build includes React, React DOM, Lucide and Inter. See NOTICE.txt in each distribution for their license terms.

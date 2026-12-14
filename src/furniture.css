@@ -1,0 +1,855 @@
+.shell.edshell {
+  width: min(96%, 1640px);
+  padding-top: 0;
+}
+.atelier {
+  padding: 20px 0 56px;
+  font-size: 14px;
+}
+.edhead,
+.edtools,
+.edbar,
+.edtabs,
+.edmetrics,
+.edquery,
+.edexamples,
+.edcolors {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.edhead {
+  margin-bottom: 18px;
+  gap: 12px;
+}
+.edhead h1 {
+  font-size: 23px;
+  letter-spacing: -0.9px;
+  line-height: 1.24;
+  margin: 0;
+}
+.edhead small {
+  margin: 2px 0 0;
+  font-size: 13px;
+}
+.edtools {
+  gap: 1px;
+  margin-left: 8px;
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+}
+.edhead > button:first-child {
+  padding: 0 12px;
+  gap: 4px;
+}
+.edgrid {
+  display: grid;
+  grid-template-columns: clamp(220px, 18vw, 275px) minmax(0, 1fr) clamp(
+      265px,
+      21vw,
+      315px
+    );
+  gap: 16px;
+  align-items: start;
+}
+.edcenter,
+.edpad {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 14px;
+}
+.edpad {
+  padding: 18px;
+}
+.edleft .edpad,
+.edright .edpad + .edpad {
+  border-top: 1px solid var(--line);
+}
+.atelier h2 {
+  font-size: 16px;
+  letter-spacing: -0.4px;
+  font-weight: 630;
+}
+.atelier p,
+.atelier small {
+  line-height: 1.5;
+  color: #626960;
+  margin: 0;
+}
+.atelier small {
+  display: block;
+  font-size: 13px;
+}
+.insideDrawer {
+  background: #eaf5ee;
+  padding: 12px;
+  border-radius: 10px;
+  color: #245b42;
+}
+.insideDrawer small {
+  margin-top: 5px;
+}
+.atelier .drawerToggle {
+  padding: 0 12px;
+  min-height: 34px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.edleft .edtabs {
+  padding: 8px 5px;
+  gap: 0;
+}
+.edleft .edtabs button {
+  font-size: clamp(12px, 0.95vw, 14px);
+  padding: 10px 5px;
+}
+.edleft .edtabs button:last-child:not(.edactive) {
+  color: #bf481a;
+}
+.library .edparts button {
+  cursor: pointer;
+}
+.library .edparts button svg:first-child {
+  position: static;
+  width: 24px;
+  height: 24px;
+  color: #355e53;
+}
+.library .segments button {
+  flex: 1;
+  padding: 0;
+}
+.library select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid var(--line);
+}
+.library input[type="range"] {
+  accent-color: var(--accent);
+  height: 18px;
+  width: 100%;
+  padding: 0;
+}
+.library p.error,
+.decorWarn {
+  padding: 10px;
+  background: #fff1e6;
+  color: #a84215;
+  border-radius: 8px;
+}
+.decorWarn {
+  width: 100%;
+}
+.edtabs {
+  padding: 12px;
+  gap: 2px;
+}
+.edtabs button {
+  flex: 1;
+  padding: 9px;
+  border-radius: 8px;
+}
+.atelier .edactive {
+  background: #fff0e6;
+  color: #b33f0c;
+}
+.edparts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.edparts button {
+  position: relative;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px 0 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: grab;
+  background: linear-gradient(#fff, #fafbf9);
+}
+.edparts button:not(:disabled):hover,
+.edoption:hover {
+  border-color: var(--accent);
+  background: #fff8f3;
+}
+.edparts button svg:last-child {
+  width: 26px;
+  height: 26px;
+  stroke-width: 1.5;
+}
+.edparts button svg:first-child {
+  position: absolute;
+  width: 13px;
+  left: 4px;
+  top: 7px;
+  color: #9da198;
+}
+.edparts + h2 {
+  margin-top: 10px;
+}
+.edopenings,
+.edlist {
+  max-height: 320px;
+  overflow: auto;
+}
+.edlist {
+  max-height: 630px;
+  gap: 1px;
+}
+.edopenings button,
+.edlist button {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 9px;
+  gap: 11px;
+  border-radius: 8px;
+}
+.edopenings button span,
+.edlist button span {
+  font-size: 13px;
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  background: #eceeea;
+  border-radius: 6px;
+}
+.edopenings button.edactive span,
+.edlist button.edactive span {
+  background: var(--accent);
+  color: white;
+}
+.edopenings button:hover,
+.edlist button:hover {
+  background: #fff7ef;
+}
+.edbar {
+  padding: 10px 18px;
+  min-height: 51px;
+  gap: 14px;
+}
+.edbar .icon + .icon {
+  margin-left: -9px;
+}
+.edright label,
+.edpad input,
+.edpad select {
+  font-size: 14px;
+}
+.edright label {
+  gap: 6px;
+}
+.edthree,
+.edtwo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.edtwo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.edthree + small {
+  margin-top: -7px;
+}
+.edright input[type="number"] {
+  padding: 9px;
+  width: 100%;
+  height: 39px;
+  font-variant-numeric: tabular-nums;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+.edright input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.edright input[type="range"] {
+  width: 100%;
+  padding: 0;
+  height: 18px;
+  accent-color: var(--accent);
+}
+.edcolors {
+  gap: 8px;
+  justify-content: space-between;
+}
+.edcolors button {
+  transition: outline-color 0.15s;
+  flex: 1;
+  aspect-ratio: 1;
+  max-width: 40px;
+  border: 1px solid #161b121f;
+  min-width: 0;
+  padding: 0;
+  background-position: center;
+  background-size: cover;
+  border-radius: 50%;
+}
+.edcolors button[aria-pressed="true"] {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.paintToggle,
+.paintHeading,
+.paintHeading button,
+.paintHex {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.paintToggle {
+  width: 100%;
+  padding: 9px 11px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 550;
+  color: #30352e;
+}
+.paintToggle:hover,
+.paintToggle[aria-expanded="true"] {
+  background: #f8f9f6;
+}
+.paintToggle svg {
+  margin-left: auto;
+  width: 16px;
+}
+.paintToggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.paintWheel,
+.paintHex span {
+  display: block;
+  flex: none;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  border: 1px solid #0002;
+  background: conic-gradient(
+    #ef5350,
+    #ffcf46,
+    #55be77,
+    #41cbd2,
+    #637cf6,
+    #c864d9,
+    #ef5350
+  );
+}
+.paintTools {
+  display: grid;
+  gap: 13px;
+  padding: 12px 3px 3px;
+  scroll-margin-bottom: 15px;
+}
+.paintHeading {
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+}
+.paintHeading button {
+  color: #226044;
+  background: #ebf5ee;
+  border-radius: 7px;
+  padding: 6px 9px;
+  font-size: 13px;
+  gap: 4px;
+}
+.paintHeading button svg {
+  width: 14px;
+  height: 14px;
+}
+.paintField,
+.paintHue {
+  cursor: crosshair;
+  touch-action: none;
+  position: relative;
+  user-select: none;
+}
+.paintField {
+  height: 128px;
+  border-radius: 9px;
+  background-image:
+    linear-gradient(to top, #000, transparent),
+    linear-gradient(to right, white, transparent);
+  box-shadow: inset 0 0 0 1px #0001;
+}
+.paintHue {
+  height: 24px;
+  cursor: ew-resize;
+}
+.paintHue::before {
+  content: "";
+  position: absolute;
+  inset: 5px 0;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+}
+.paintField i,
+.paintHue i {
+  position: absolute;
+  top: 50%;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  box-shadow:
+    0 0 0 1px #0005,
+    0 1px 4px #0004;
+  pointer-events: none;
+}
+.paintHue i {
+  width: 19px;
+  height: 19px;
+}
+.edright .paintHex {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+}
+.paintHex span {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+.edright .paintHex input {
+  height: 36px;
+  letter-spacing: 0.6px;
+  font:
+    500 14px ui-monospace,
+    monospace;
+  padding: 6px 9px;
+}
+.paintHex input[aria-invalid="true"] {
+  border-color: #cf5c35;
+}
+@media (max-width: 1000px) {
+  body:has(.paintTools) {
+    overflow: hidden;
+  }
+  .customPaint:has(.paintTools)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 101;
+    background: #f5f6f3;
+  }
+  .paintTools {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 103;
+    padding: 14px max(24px, calc((100vw - 440px) / 2))
+      max(16px, env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: white;
+    gap: 10px;
+    max-height: 55dvh;
+    overflow: auto;
+  }
+  .paintTools .paintField {
+    height: clamp(76px, 17dvh, 145px);
+  }
+  .atelier:has(.paintTools) .workview {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 102;
+    height: max(45dvh, calc(100dvh - clamp(76px, 17dvh, 145px) - 181px));
+  }
+  .atelier:has(.paintTools) .workview .modelbottom,
+  .atelier:has(.paintTools) .workview .modelActions {
+    display: none;
+  }
+  .edright .paintHex input {
+    font-size: 16px;
+  }
+}
+.edpad .segments button,
+.edask .segments button {
+  height: 27px;
+  font-size: 13px;
+  padding: 0 12px;
+}
+.workview {
+  height: clamp(405px, 51vh, 640px);
+  background: radial-gradient(ellipse at 50% 30%, #fbfbf8, #eef0eb 85%);
+  border-block: 1px solid var(--line);
+}
+.workview.viewportFull {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  height: 100dvh;
+}
+.workview .zoom {
+  pointer-events: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px #25271508;
+}
+.workview .zoom button,
+.workview .zoom button:last-child,
+.workview .zoom button:nth-child(2) {
+  width: auto;
+  min-width: 34px;
+  height: 33px;
+  padding: 0 10px;
+  border: 0;
+  font-size: 13px;
+}
+.workview .zoom .icon {
+  padding: 0 7px;
+}
+.workview .zoom button[aria-pressed="true"] {
+  color: #cd4b14;
+  background: #fff0e6;
+  border-radius: 8px;
+}
+.workview .deleteSelection {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 12px;
+  min-height: 36px;
+  border: 1px solid #e9b6ae;
+  border-radius: 9px;
+  background: #fff9f8;
+  box-shadow: 0 2px 6px #5422170d;
+  color: #aa3022;
+  font-size: 13px;
+  font-weight: 600;
+}
+.workview .deleteSelection:hover,
+.workview .deleteSelection:focus-visible {
+  color: #92251a;
+  background: #ffe8e3;
+  border-color: #d88576;
+}
+.workview .deleteSelection svg {
+  flex-shrink: 0;
+}
+.workview .modelbottom > span {
+  font-size: 13px;
+  line-height: 1.3;
+  background: #f7f8f4de;
+  padding: 6px 9px;
+  border-radius: 6px;
+  max-width: 68%;
+}
+.rulings {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  fill: #615e54;
+}
+.rulings path {
+  stroke: #575a51;
+  stroke-width: 1;
+}
+.rulings rect {
+  fill: #fff;
+  stroke: #e1ded6;
+}
+.rulings text {
+  font-size: 12px;
+  font-weight: 600;
+}
+.edmetrics {
+  padding: 17px 20px;
+  gap: clamp(15px, 2.6vw, 48px);
+}
+.edmetrics strong {
+  display: block;
+  font-size: 22px;
+  letter-spacing: -0.8px;
+  font-weight: 650;
+  margin-top: 2px;
+  white-space: nowrap;
+}
+.edmetrics button {
+  margin-left: auto;
+}
+.edask {
+  padding: 15px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.edask .edbar {
+  padding: 0;
+  min-height: auto;
+}
+.edask h2 svg {
+  color: var(--accent);
+}
+.edquery {
+  border: 1px solid #d8dbd5;
+  border-radius: 11px;
+  padding: 4px 4px 4px 12px;
+}
+.edquery:focus-within {
+  border-color: var(--accent);
+}
+.edquery input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  box-shadow: none !important;
+  border: 0;
+  outline: none;
+  padding: 0;
+  font-size: 15px;
+}
+.edquery button {
+  min-height: 36px;
+  padding: 0 12px;
+}
+.edexamples {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.edexamples button {
+  font-size: 13px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: #f2f4ef;
+}
+.edstock {
+  margin-top: 16px;
+}
+.edstock p {
+  padding: 15px;
+}
+.edboards {
+  display: flex;
+  overflow: auto;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.edboards article {
+  text-align: center;
+}
+.edboards article:only-child {
+  max-width: 800px;
+}
+.edboards article:only-child svg.drawing {
+  height: 260px;
+}
+.saved {
+  flex-wrap: wrap;
+}
+.edboards article {
+  flex: 1 0 min(300px, 92%);
+  max-width: 540px;
+  padding: 18px;
+}
+.edboards svg.drawing {
+  display: block;
+  width: 100%;
+  height: 180px;
+  margin-bottom: 14px;
+}
+.edSummary {
+  padding: 12px;
+  background: #f7f8f6;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.edSummary svg {
+  width: 100%;
+  height: 135px;
+}
+.edSummary strong {
+  display: block;
+  font-size: 19px;
+  margin: 10px 0;
+}
+.edoption {
+  padding: 12px;
+  justify-content: flex-start;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.atelier .error {
+  color: #973813;
+  background: #ffefe6;
+}
+@media (max-width: 1160px) {
+  .edgrid {
+    grid-template-columns: 215px minmax(0, 1fr) 246px;
+    gap: 10px;
+  }
+  .edpad {
+    padding: 13px;
+  }
+  .edmetrics {
+    padding: 13px;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .edmetrics strong {
+    font-size: 19px;
+  }
+  .edhead {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .edhead button.outline,
+  .edhead button.primary {
+    padding: 0 9px;
+  }
+  .workview .modelbottom > span {
+    max-width: 54%;
+  }
+  .edask .edbar {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+}
+@media (max-width: 1000px) {
+  .edgrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .edcenter {
+    grid-column: 1/-1;
+    grid-row: 1;
+  }
+  .edmetrics {
+    gap: 5vw;
+  }
+  .edhead .grow {
+    display: none;
+  }
+  .edhead {
+    justify-content: flex-start;
+  }
+  .edtools {
+    margin-right: auto;
+  }
+}
+@media (max-width: 650px) {
+  .shell.edshell {
+    width: 94%;
+  }
+  .atelier {
+    padding-top: 14px;
+  }
+  .edgrid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .edhead {
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .edhead h1 {
+    font-size: 18px;
+  }
+  .edhead button.outline,
+  .edhead button.primary {
+    font-size: 13px;
+    gap: 5px;
+    padding: 0 8px;
+    min-height: 36px;
+  }
+  .edhead button:not(:first-child) svg {
+    display: none;
+  }
+  .edtools button.icon svg {
+    display: block;
+  }
+  .edtools {
+    margin-left: auto;
+    margin-right: 0;
+    padding-left: 4px;
+  }
+  .edhead > button:nth-last-child(-n + 4) {
+    flex: 1 0 auto;
+  }
+  .edcenter {
+    display: contents;
+  }
+  .edcenter > section {
+    order: -1;
+  }
+  .edcenter > .edask {
+    order: 1;
+  }
+  .workview {
+    height: 380px;
+  }
+  .workview .modelbottom > span {
+    font-size: 12px;
+  }
+  .edbar {
+    padding: 7px 10px;
+    gap: 6px;
+  }
+  .edbar small {
+    font-size: 12px;
+  }
+  .workview .modeltop,
+  .workview .modelbottom {
+    left: 8px;
+    right: 8px;
+  }
+  .workview .zoom button:last-child,
+  .workview .zoom button:nth-child(2),
+  .workview .zoom button {
+    min-width: 30px;
+    padding: 0 7px;
+  }
+  .edmetrics {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .edmetrics button {
+    width: 100%;
+    margin-top: 5px;
+  }
+  .edmetrics strong {
+    font-size: 18px;
+  }
+  .edask {
+    padding: 12px;
+  }
+  .edask h2 {
+    font-size: 15px;
+  }
+  .edask .segments button {
+    padding: 0 8px;
+  }
+  .edparts {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .edexamples button {
+    font-size: 12px;
+  }
+  .edhead .icon {
+    width: 28px;
+  }
+  .edSummary {
+    padding: 7px;
+  }
+  .edSummary svg {
+    height: 108px;
+  }
+}

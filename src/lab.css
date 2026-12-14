@@ -1,0 +1,514 @@
+.labLaunch {
+  width: 100%;
+  border: 1px solid #e6dbce;
+  background: linear-gradient(105deg, #fff9f1, #fff 65%);
+  border-radius: 15px;
+  padding: 15px 19px;
+  gap: 13px;
+  text-align: left;
+  margin: 0 0 17px;
+  color: #262c28;
+}
+.labLaunch small,
+.pact small,
+.pactHistory small {
+  display: block;
+  font-size: 13px;
+  font-weight: 450;
+  color: #666e67;
+  line-height: 1.5;
+}
+.labLaunch strong,
+.labLinks a,
+.labPeers a,
+.labMore {
+  color: #b34518;
+  font-size: 13px;
+  font-weight: 600;
+}
+.labStamp {
+  display: grid;
+  place-items: center;
+  background: #ffe6d7;
+  color: #bb481d;
+  border-radius: 12px;
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+.labStamp svg {
+  width: 21px;
+  height: 21px;
+}
+.pact {
+  font-size: 14px;
+  padding-bottom: 40px;
+}
+.labGrid {
+  display: grid;
+  grid-template-columns: minmax(325px, 0.85fr) minmax(0, 1.72fr);
+  gap: 22px;
+  align-items: start;
+}
+.labStack,
+.pactBox,
+.pactImport {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.pactBox {
+  padding: 21px;
+  gap: 14px;
+}
+.pact h2,
+.pact h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  letter-spacing: -0.4px;
+  font-size: 18px;
+  margin: 0;
+}
+.pact h2 svg,
+.pact h3 svg {
+  width: 20px;
+  height: 20px;
+  color: #4b6053;
+}
+.pact h3 {
+  font-size: 15px;
+}
+.pact p,
+.pactImport p {
+  color: #626861;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+}
+.pactTitle,
+.labLinks,
+.labGood,
+.pactTick,
+.labTag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pactTitle {
+  justify-content: space-between;
+}
+.labGood,
+.labTag {
+  font-size: 13px;
+  font-weight: 600;
+  color: #256846;
+  gap: 6px;
+}
+.labGood svg {
+  width: 16px;
+}
+.labTag {
+  background: #eff4ef;
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+.pact .labWarn,
+.pact [role="alert"],
+.pactImport [role="alert"] {
+  color: #a33716;
+}
+.labItem,
+.labSheet,
+.labReview {
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 10px;
+}
+.labItem .pactTitle,
+.pactTitle:has(select) {
+  flex-wrap: nowrap;
+}
+.pact select,
+.pact input,
+.pactImport input {
+  font-size: 14px;
+  padding: 7px 10px;
+  height: 38px;
+  background: #fff;
+}
+.labItem .itemName {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  font-weight: 620;
+  border: 1px solid transparent;
+  box-shadow: none;
+  padding: 3px;
+  height: 30px;
+}
+.labItem .itemName:focus,
+.labItem .itemName:hover {
+  border-color: var(--line);
+}
+.labItem select,
+.pactTitle h2 + select {
+  width: auto;
+  height: 33px;
+  padding: 4px 30px 4px 9px;
+  background: #f5f7f4;
+  border: 1px solid #e2e6de;
+  appearance: auto;
+  font-size: 13px;
+}
+.labItem .icon {
+  width: 28px;
+  height: 32px;
+}
+.pactTitle select:first-child {
+  flex: 1;
+  appearance: auto;
+}
+.labInputs,
+.labFields,
+.labPeers,
+.labPair,
+.checkGrid,
+.returnGrid,
+.remnantRow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.labFields,
+.labPair,
+.checkGrid,
+.returnGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.labFields label {
+  font-size: 13px;
+  gap: 6px;
+}
+.labFields select {
+  appearance: auto;
+}
+.labModel > .pactTitle {
+  padding: 13px 18px;
+  min-height: 59px;
+}
+.labModel > .pactTitle > span:not(.labGood) {
+  font-size: 13px;
+  color: #657065;
+}
+.labModel .workview:not(.viewportFull) {
+  height: clamp(335px, 42vh, 535px);
+}
+.labModel .outline {
+  font-size: 13px;
+  min-height: 34px;
+  padding: 5px 10px;
+}
+.labOptions {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(auto-fit, minmax(108px, 1fr));
+  padding: 0 15px 16px;
+}
+.labOptions button {
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 2px;
+  color: #313d36;
+  font-size: 12px;
+  min-width: 0;
+}
+.labOptions button svg {
+  height: 58px;
+  width: 94px;
+}
+.labOptions button small {
+  font-size: 11px;
+}
+.labOptions button[aria-pressed="true"],
+.offerRow[aria-pressed="true"] {
+  background: #fff7f1;
+  border-color: #eb8355;
+  box-shadow: inset 0 0 0 0.5px #eb8355;
+}
+.labOptions button:hover,
+.offerRow:hover {
+  background: #f8f7f4;
+}
+.labPeers > div {
+  background: #f6f8f5;
+  border: 1px solid #e7ebe5;
+  padding: 13px;
+  border-radius: 12px;
+  min-width: 0;
+}
+.labPeers a {
+  margin-top: 6px;
+  gap: 5px;
+  justify-content: start;
+}
+.labPeers a svg {
+  width: 13px;
+  height: 13px;
+}
+.pactTick {
+  flex-direction: row;
+  justify-content: start;
+  font-size: 14px;
+  cursor: pointer;
+  color: #333e35;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+.pact input[type="checkbox"] {
+  appearance: auto;
+  accent-color: #cd5322;
+  width: 16px;
+  height: 16px;
+  box-shadow: none;
+  flex: none;
+}
+.pact summary,
+.pactHistory summary {
+  color: #505c55;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 550;
+}
+.labNotice {
+  border-radius: 12px;
+  padding: 13px 16px;
+  line-height: 1.5;
+  background: #fff2e6;
+  color: #8e3a18;
+}
+.offerRow {
+  border: 1px solid #dcded7;
+  border-radius: 12px;
+  padding: 13px 15px;
+  text-align: left;
+  justify-content: space-between;
+  gap: 12px;
+}
+.offerRow > span:last-child {
+  text-align: right;
+}
+.offerRow b {
+  font-size: 16px;
+}
+.labPair > div {
+  background: #f5f6f3;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+.labPair svg {
+  display: block;
+  width: 100%;
+  height: 120px;
+  margin: auto;
+}
+.checkGrid > div {
+  display: flex;
+  align-items: start;
+  gap: 7px;
+  font-weight: 550;
+}
+.checkGrid svg {
+  color: #377050;
+  width: 17px;
+  flex: none;
+}
+.labSheet .drawing,
+.returnGrid .drawing {
+  width: 100%;
+  height: 225px;
+}
+.labSheet a {
+  justify-self: start;
+}
+.labLinks {
+  justify-content: space-between;
+}
+.labLinks svg {
+  width: 16px;
+}
+.remnantRow {
+  align-items: center;
+  grid-template-columns: 20px repeat(3, minmax(0, 1fr));
+  margin: 8px 0;
+}
+.returnGrid button {
+  margin-top: 15px;
+}
+.pactImport .pactTitle a {
+  max-width: 70%;
+  display: block;
+  overflow-wrap: anywhere;
+}
+.pactImport textarea {
+  min-height: 88px;
+}
+@media (max-width: 1280px) {
+  .navbar .tabs svg {
+    display: none;
+  }
+  .navbar .tabs {
+    gap: 12px;
+    margin-left: 4px;
+  }
+}
+@media (max-width: 970px) {
+  .labGrid {
+    grid-template-columns: 1fr;
+  }
+  .labOptions {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .labStack {
+    display: contents;
+  }
+  .labGrid {
+    gap: 14px;
+  }
+  .labGrid .labStack:first-child > section:nth-child(2) {
+    order: 0;
+  }
+}
+@media (max-width: 650px) {
+  .pactBox {
+    padding: 14px;
+  }
+  .labPeers {
+    gap: 4px;
+  }
+  .labPeers > div {
+    padding: 8px 4px;
+  }
+  .labPeers .pactTick,
+  .labPeers a {
+    font-size: 11px;
+    gap: 3px;
+  }
+  .pact .labPeers input {
+    width: 13px;
+  }
+  .labPeers a {
+    justify-content: center;
+  }
+  .labPair > div {
+    padding: 8px;
+  }
+  .checkGrid {
+    gap: 10px;
+  }
+  .returnGrid {
+    grid-template-columns: 1fr;
+  }
+  .labLaunch {
+    padding: 12px;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 7px;
+  }
+  .labLaunch small,
+  .labLaunch strong {
+    display: none;
+  }
+  .labModel > .pactTitle {
+    padding: 12px;
+  }
+  .pact h2 {
+    font-size: 16px;
+  }
+  .labItem select {
+    padding-right: 4px;
+  }
+  .labOptions button {
+    font-size: 11px;
+  }
+  .labOptions {
+    padding: 0 8px 12px;
+  }
+  .navbar .tabs {
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .labGrid .labStack:first-child > section:first-child {
+    order: 0;
+  }
+  .pact .labInputs input {
+    font-size: 16px;
+  }
+  .labOptions button svg {
+    width: 82px;
+  }
+  .pact .primary,
+  .pact .dark {
+    font-size: 13px;
+  }
+}
+.labGrid .labStack:first-child {
+  align-self: stretch;
+}
+.labSelected {
+  position: sticky;
+  top: 20px;
+}
+.labSelected > .pactTitle {
+  padding: 17px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.labSelected > .pactTitle b {
+  color: #ac3d11;
+  font-size: 18px;
+}
+.labSelected .labModel .workview:not(.viewportFull) {
+  height: clamp(280px, 37vh, 380px);
+}
+.labSelected .workview:not(.viewportFull) .modelActions {
+  display: none;
+}
+.labSelected .workview:not(.viewportFull) .modelbottom span {
+  font-size: 12px;
+}
+.labSelected .pactBox {
+  border-top: 1px solid var(--line);
+  padding: 16px 18px;
+  gap: 9px;
+}
+.labSelected .pactTitle {
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+}
+@media (max-height: 760px) {
+  .labSelected {
+    top: 8px;
+  }
+}
+.labDelta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  background: #eff6ef;
+  color: #245640;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.55;
+  padding: 12px 16px;
+}
+.labDelta span:last-child {
+  margin-left: auto;
+}
